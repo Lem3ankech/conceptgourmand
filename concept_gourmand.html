@@ -3,30 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Concept Gourmand | Gâteaux &amp; Pâtisseries Artisanales Fait Maison</title>
+    <title>Concept Gourmand | L'Art de la Pâtisserie Faite Maison</title>
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <!-- Google Fonts : Playfair Display & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Palette personnalisée Tailwind -->
+    <!-- Configuration personnalisée de la palette Concept Gourmand -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        ivory: '#FCF8F3',
-                        cream: '#F5ECE3',
-                        blush: '#EBD3CC',
-                        'blush-soft': '#F6E8E4',
-                        rose: '#C98A7E',
-                        'rose-dark': '#A8685C',
-                        cocoa: '#3B2820',
-                        'cocoa-light': '#6B4F43',
-                        gold: '#C49A52',
-                        'gold-light': '#E2C996',
+                        ivory: '#FFFDF9',
+                        blush: '#F8E8E4',
+                        'blush-dark': '#ECD1CA',
+                        cocoa: '#4A2C2A',
+                        'cocoa-light': '#6E4B48',
+                        gold: '#C89D5C',
+                        'gold-light': '#E2C391',
                     },
                     fontFamily: {
                         serif: ['"Playfair Display"', 'Georgia', 'serif'],
@@ -38,15 +35,15 @@
     </script>
 
     <style>
-        /* Texture douce inspirée de l'univers pâtissier */
+        /* Texture discrète et chaleureuse sur le fond ivoire */
         body {
-            background-color: #FCF8F3;
-            color: #3B2820;
-            background-image: radial-gradient(rgba(196, 154, 82, 0.14) 0.75px, transparent 0.75px);
-            background-size: 32px 32px;
+            background-color: #FFFDF9;
+            color: #4A2C2A;
+            background-image: radial-gradient(rgba(200, 157, 92, 0.14) 0.7px, transparent 0.7px);
+            background-size: 30px 30px;
         }
 
-        /* Effet d'élévation subtil au survol des cartes */
+        /* Animation douce au survol des cartes de créations */
         .creation-card {
             transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
                         box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
@@ -54,14 +51,14 @@
 
         .creation-card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 22px 40px -12px rgba(59, 40, 32, 0.16);
+            box-shadow: 0 22px 40px -12px rgba(74, 44, 42, 0.16);
         }
 
-        /* Animation douce d'apparition */
+        /* Apparition fluide des éléments du héros */
         @keyframes fadeUp {
             from {
                 opacity: 0;
-                transform: translateY(20px);
+                transform: translateY(18px);
             }
             to {
                 opacity: 1;
@@ -70,32 +67,32 @@
         }
 
         .animate-fade-up {
-            animation: fadeUp 0.8s ease-out forwards;
+            animation: fadeUp 0.75s ease-out forwards;
         }
     </style>
 </head>
 <body class="font-sans antialiased selection:bg-blush selection:text-cocoa overflow-x-hidden">
 
     <!-- ========================================== -->
-    <!-- BARRE DE NAVIGATION                        -->
+    <!-- 1. BARRE DE NAVIGATION FIXE ET ÉPURÉE      -->
     <!-- ========================================== -->
-    <header class="sticky top-0 z-40 bg-ivory/85 backdrop-blur-md border-b border-blush/60">
+    <header class="fixed top-0 inset-x-0 z-50 bg-ivory/90 backdrop-blur-md border-b border-blush-dark/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Logo -->
+            <!-- Logo Concept Gourmand -->
             <a href="#" class="flex items-center gap-2.5 group">
                 <span class="w-9 h-9 rounded-full bg-cocoa text-gold-light flex items-center justify-center font-serif italic font-bold text-lg shadow-sm group-hover:scale-105 transition">
                     C
                 </span>
                 <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-cocoa">
-                    Concept <span class="italic font-medium text-rose-dark">Gourmand</span>
+                    Concept <span class="italic font-medium text-gold">Gourmand</span>
                 </span>
             </a>
 
             <!-- Liens de navigation (bureau) -->
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-cocoa-light">
-                <a href="#creations" class="hover:text-rose-dark transition">Nos Créations</a>
-                <a href="#a-propos" class="hover:text-rose-dark transition">À Propos</a>
-                <a href="#commander" class="hover:text-rose-dark transition">Commander</a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-cocoa-light" aria-label="Navigation principale">
+                <a href="#creations" class="hover:text-cocoa transition">Créations</a>
+                <a href="#a-propos" class="hover:text-cocoa transition">À propos</a>
+                <a href="#commander" class="hover:text-cocoa transition">Commander</a>
             </nav>
 
             <!-- Bouton Instagram -->
@@ -103,46 +100,46 @@
                 href="https://www.instagram.com/concept_gourmand/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-cocoa hover:bg-rose-dark text-ivory text-xs sm:text-sm font-semibold shadow-sm transition-all duration-300"
+                class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-cocoa hover:bg-gold text-ivory text-xs sm:text-sm font-semibold shadow-sm transition-all duration-300"
             >
                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                 </svg>
-                <span class="hidden sm:inline">Suivre sur Instagram</span>
-                <span class="sm:hidden">Suivre</span>
+                <span class="hidden sm:inline">Voir sur Instagram</span>
+                <span class="sm:hidden">Instagram</span>
             </a>
         </div>
     </header>
 
     <!-- ========================================== -->
-    <!-- SECTION HÉROS                              -->
+    <!-- 2. SECTION HÉRO                            -->
     <!-- ========================================== -->
-    <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden">
+    <section class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
 
                 <!-- Colonne Texte -->
                 <div class="lg:col-span-6 text-center lg:text-left animate-fade-up">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush-soft border border-blush text-rose-dark text-xs font-semibold tracking-widest uppercase mb-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush border border-blush-dark text-cocoa text-xs font-semibold tracking-widest uppercase mb-6">
                         <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-                        Pâtisserie Artisanale Fait Maison
+                        Pâtisserie Artisanale • Fait Maison
                     </div>
 
                     <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-cocoa leading-[1.12] tracking-tight mb-6">
-                        Des gâteaux et pâtisseries faits maison, <span class="italic text-rose-dark">avec amour</span>
+                        L'Art de la Pâtisserie <span class="italic text-gold">Faite Maison</span>
                     </h1>
 
                     <p class="text-base sm:text-lg text-cocoa-light leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
-                        Découvrez les créations artisanales de <strong>Concept Gourmand</strong> : des douceurs préparées avec des ingrédients soigneusement sélectionnés et une touche artistique pour sublimer vos fêtes et moments gourmands.
+                        Chez <strong>Concept Gourmand</strong>, chaque gâteau et chaque douceur sont façonnés à la main avec des ingrédients nobles, beaucoup de passion et une touche d'élégance pour sublimer vos moments précieux.
                     </p>
 
-                    <!-- Boutons d'action -->
+                    <!-- Deux boutons d'action -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
                         <a
                             href="#creations"
-                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-cocoa hover:bg-rose-dark text-ivory font-semibold text-sm sm:text-base shadow-lg shadow-cocoa/15 transition-all duration-300 hover:-translate-y-0.5"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-cocoa hover:bg-cocoa-light text-ivory font-semibold text-sm sm:text-base shadow-lg shadow-cocoa/15 transition-all duration-300 hover:-translate-y-0.5"
                         >
-                            Voir nos créations
+                            Découvrir nos créations
                             <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
                             </svg>
@@ -151,58 +148,59 @@
                             href="https://www.instagram.com/concept_gourmand/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-cream hover:bg-blush-soft text-cocoa font-semibold text-sm sm:text-base border border-gold/40 transition-all duration-300"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-blush hover:bg-blush-dark text-cocoa font-semibold text-sm sm:text-base border border-gold/40 transition-all duration-300"
                         >
-                            <svg class="w-5 h-5 text-rose-dark" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                             </svg>
                             Commander sur Instagram
                         </a>
                     </div>
 
-                    <!-- Points forts -->
-                    <div class="mt-10 pt-8 border-t border-blush/80 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-cocoa-light">
+                    <!-- Engagements clés -->
+                    <div class="mt-10 pt-8 border-t border-blush-dark/70 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-cocoa-light">
                         <div class="flex items-center gap-2">
                             <span class="text-gold text-base">✦</span>
                             <span>100% Fait Maison</span>
                         </div>
                         <div class="flex items-center gap-2">
                             <span class="text-gold text-base">✦</span>
-                            <span>Préparé à la commande</span>
+                            <span>Ingrédients Sélectionnés</span>
                         </div>
                         <div class="flex items-center gap-2">
                             <span class="text-gold text-base">✦</span>
-                            <span>Designs sur mesure</span>
+                            <span>Créations Sur-Mesure</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Colonne Photo -->
+                <!-- Colonne Grande Photo Appétissante -->
                 <div class="lg:col-span-6 relative">
                     <div class="relative max-w-lg mx-auto">
-                        <!-- Fond décoratif doux -->
-                        <div class="absolute -inset-4 bg-gradient-to-tr from-blush/60 via-cream to-gold-light/30 rounded-[2.5rem] -rotate-2"></div>
+                        <!-- Cadre décoratif rose poudré / doré -->
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-blush via-ivory to-gold-light/40 rounded-[2.5rem] -rotate-2"></div>
 
-                        <!-- Photo vedette -->
-                        <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white aspect-[4/4.2] bg-cream">
+                        <!-- Photo vedette avec fallback SVG automatique -->
+                        <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white aspect-[4/4.2] bg-blush">
                             <img
                                 src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=80"
-                                alt="Gâteau signature fait maison Concept Gourmand"
+                                alt="Gâteau artisanal fait maison signé Concept Gourmand"
                                 class="w-full h-full object-cover"
-                                onerror="this.onerror=null; this.src='https://placehold.co/800x850/F5ECE3/3B2820?text=Concept+Gourmand';"
+                                data-fallback-title="Gâteau Signature"
+                                onerror="appliquerFallbackSVG(this)"
                             >
                         </div>
 
                         <!-- Badge flottant -->
-                        <div class="hidden sm:flex items-center gap-3 absolute -bottom-5 -left-6 bg-white/95 backdrop-blur-sm px-5 py-3.5 rounded-2xl shadow-xl border border-blush/60">
-                            <div class="w-10 h-10 rounded-full bg-blush-soft flex items-center justify-center text-rose-dark">
+                        <div class="hidden sm:flex items-center gap-3 absolute -bottom-5 -left-6 bg-white/95 backdrop-blur-sm px-5 py-3.5 rounded-2xl shadow-xl border border-blush-dark/60">
+                            <div class="w-10 h-10 rounded-full bg-blush flex items-center justify-center text-gold">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
                                 </svg>
                             </div>
                             <div>
                                 <p class="text-xs font-semibold text-cocoa uppercase tracking-wider">Frais du jour</p>
-                                <p class="text-xs text-cocoa-light">Commandez en DM sur Instagram</p>
+                                <p class="text-xs text-cocoa-light">Commandes sur @concept_gourmand</p>
                             </div>
                         </div>
                     </div>
@@ -213,17 +211,16 @@
     </section>
 
     <!-- ========================================== -->
-    <!-- GALERIE DES CRÉATIONS                      -->
+    <!-- 3. GALERIE « NOS CRÉATIONS PHARES »        -->
     <!-- ========================================== -->
-    <!-- ASTUCE : Remplacez facilement les URLs `src` et les descriptions ci-dessous par vos propres photos ! -->
-    <section id="creations" class="py-20 sm:py-24 bg-white/70 border-y border-blush/50">
+    <section id="creations" class="py-20 sm:py-24 bg-white/80 border-y border-blush-dark/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <!-- En-tête de section -->
+            <!-- En-tête de la galerie -->
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-rose-dark mb-3">Notre Carte Signature</p>
+                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gold mb-3">La Boutique</p>
                 <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cocoa mb-4">
-                    Nos Créations <span class="italic text-rose-dark">Gourmandes</span>
+                    Nos Créations <span class="italic text-gold">Phares</span>
                 </h2>
                 <div class="flex items-center justify-center gap-3 mb-4">
                     <span class="h-px w-10 bg-gold/60"></span>
@@ -231,170 +228,188 @@
                     <span class="h-px w-10 bg-gold/60"></span>
                 </div>
                 <p class="text-sm sm:text-base text-cocoa-light leading-relaxed">
-                    Un aperçu de nos gâteaux et pâtisseries faits maison. Chaque création est personnalisable selon vos envies, la taille et le thème de votre événement.
+                    Découvrez nos spécialités artisanales. Les tarifs indiqués sont donnés à titre indicatif et peuvent être adaptés selon la taille, les saveurs et le décor souhaités.
                 </p>
             </div>
 
-            <!-- Grille 3x2 responsive -->
+            <!-- Grille responsive de 6 cartes -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8">
 
-                <!-- Création 1 : Gâteaux Personnalisés -->
-                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush/60 shadow-sm flex flex-col">
-                    <div class="aspect-[4/3] w-full overflow-hidden bg-cream relative">
+                <!-- Carte 1 : Layer Cakes Personnalisés -->
+                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush-dark/60 shadow-sm flex flex-col">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-blush relative">
                         <img
                             src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=900&q=80"
-                            alt="Gâteaux personnalisés et layer cakes"
+                            alt="Layer cakes personnalisés et gâteaux d'anniversaire"
                             class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F5ECE3/A8685C?text=G%C3%A2teaux+Personnalis%C3%A9s';"
+                            data-fallback-title="Layer Cakes Personnalisés"
+                            onerror="appliquerFallbackSVG(this)"
                         >
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-cocoa text-xs font-semibold shadow-sm">
-                            Sur mesure
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-cocoa text-xs font-semibold shadow-sm border border-gold/25">
+                            Sur-Mesure
                         </span>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
                         <div>
-                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Gâteaux Personnalisés</h3>
+                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Layer Cakes Personnalisés</h3>
                             <p class="text-sm text-cocoa-light leading-relaxed">
-                                Layer cakes moelleux, gâteaux d'anniversaire et pièces d'événements décorés selon vos couleurs et vos saveurs préférées.
+                                Génoises moelleuses, crèmes légères et décors élégants conçus selon le thème et les saveurs de votre fête.
                             </p>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-blush/50 flex items-center justify-between text-xs font-semibold">
-                            <span class="text-gold">Sur commande</span>
-                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-rose-dark hover:text-cocoa transition">
-                                Commander en DM →
+                        <div class="mt-5 pt-4 border-t border-blush-dark/50 flex items-center justify-between text-xs sm:text-sm font-semibold">
+                            <span class="text-gold">À partir de 65 DT</span>
+                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-cocoa hover:text-gold transition">
+                                Commander →
                             </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Création 2 : Tartes & Tartelettes Artisanales -->
-                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush/60 shadow-sm flex flex-col">
-                    <div class="aspect-[4/3] w-full overflow-hidden bg-cream relative">
+                <!-- Carte 2 : Tartes & Tartelettes Artisanales -->
+                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush-dark/60 shadow-sm flex flex-col">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-blush relative">
                         <img
                             src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80"
-                            alt="Tartes et tartelettes artisanales aux fruits"
+                            alt="Tartes et tartelettes artisanales aux fruits frais"
                             class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F5ECE3/A8685C?text=Tartes+%26+Tartelettes';"
+                            data-fallback-title="Tartes & Tartelettes"
+                            onerror="appliquerFallbackSVG(this)"
                         >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-cocoa text-xs font-semibold shadow-sm border border-gold/25">
+                            Fruits de Saison
+                        </span>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
                         <div>
                             <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Tartes &amp; Tartelettes Artisanales</h3>
                             <p class="text-sm text-cocoa-light leading-relaxed">
-                                Pâte sablée pur beurre et croquante, garnie de crème pâtissière onctueuse et de fruits de saison frais.
+                                Pâte sablée croquante pur beurre, crème pâtissière vanille et fruits frais soigneusement disposés.
                             </p>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-blush/50 flex items-center justify-between text-xs font-semibold">
-                            <span class="text-gold">Sur commande</span>
-                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-rose-dark hover:text-cocoa transition">
-                                Commander en DM →
+                        <div class="mt-5 pt-4 border-t border-blush-dark/50 flex items-center justify-between text-xs sm:text-sm font-semibold">
+                            <span class="text-gold">À partir de 45 DT</span>
+                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-cocoa hover:text-gold transition">
+                                Commander →
                             </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Création 3 : Cupcakes & Mignardises -->
-                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush/60 shadow-sm flex flex-col">
-                    <div class="aspect-[4/3] w-full overflow-hidden bg-cream relative">
+                <!-- Carte 3 : Cupcakes & Douceurs -->
+                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush-dark/60 shadow-sm flex flex-col">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-blush relative">
                         <img
                             src="https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=900&q=80"
-                            alt="Cupcakes et mignardises gourmandes"
+                            alt="Cupcakes moelleux et douceurs gourmandes"
                             class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F5ECE3/A8685C?text=Cupcakes+%26+Mignardises';"
+                            data-fallback-title="Cupcakes & Douceurs"
+                            onerror="appliquerFallbackSVG(this)"
                         >
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Cupcakes &amp; Mignardises</h3>
-                            <p class="text-sm text-cocoa-light leading-relaxed">
-                                Assortiments gourmands et raffinés, parfaits pour vos fêtes, tables de desserts, réceptions ou coffrets cadeaux.
-                            </p>
-                        </div>
-                        <div class="mt-5 pt-4 border-t border-blush/50 flex items-center justify-between text-xs font-semibold">
-                            <span class="text-gold">Sur commande</span>
-                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-rose-dark hover:text-cocoa transition">
-                                Commander en DM →
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Création 4 : Pâtisseries Françaises & Macarons -->
-                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush/60 shadow-sm flex flex-col">
-                    <div class="aspect-[4/3] w-full overflow-hidden bg-cream relative">
-                        <img
-                            src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=900&q=80"
-                            alt="Pâtisseries françaises et macarons artisanaux"
-                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F5ECE3/A8685C?text=Macarons+%26+P%C3%A2tisseries';"
-                        >
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-gold text-white text-xs font-semibold shadow-sm">
-                            Coup de cœur
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-cocoa text-xs font-semibold shadow-sm border border-gold/25">
+                            Coffrets
                         </span>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
                         <div>
-                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Pâtisseries Françaises &amp; Macarons</h3>
+                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Cupcakes &amp; Douceurs</h3>
                             <p class="text-sm text-cocoa-light leading-relaxed">
-                                Macarons croquants et fondants, éclairs gourmands et choux délicats préparés dans la pure tradition pâtissière.
+                                Assortiments de cupcakes fondants et mignardises raffinées pour vos goûters, fêtes et cadeaux gourmands.
                             </p>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-blush/50 flex items-center justify-between text-xs font-semibold">
-                            <span class="text-gold">Sur commande</span>
-                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-rose-dark hover:text-cocoa transition">
-                                Commander en DM →
+                        <div class="mt-5 pt-4 border-t border-blush-dark/50 flex items-center justify-between text-xs sm:text-sm font-semibold">
+                            <span class="text-gold">À partir de 30 DT</span>
+                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-cocoa hover:text-gold transition">
+                                Commander →
                             </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Création 5 : Desserts au Chocolat -->
-                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush/60 shadow-sm flex flex-col">
-                    <div class="aspect-[4/3] w-full overflow-hidden bg-cream relative">
+                <!-- Carte 4 : Macarons & Pâtisseries Françaises -->
+                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush-dark/60 shadow-sm flex flex-col">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-blush relative">
+                        <img
+                            src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=900&q=80"
+                            alt="Macarons artisanaux et pâtisseries françaises"
+                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                            data-fallback-title="Macarons & Pâtisseries"
+                            onerror="appliquerFallbackSVG(this)"
+                        >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-gold text-ivory text-xs font-semibold shadow-sm">
+                            Coup de Cœur
+                        </span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Macarons &amp; Pâtisseries Françaises</h3>
+                            <p class="text-sm text-cocoa-light leading-relaxed">
+                                Coques délicates et ganaches parfumées, accompagnées de grands classiques revisités avec finesse.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-blush-dark/50 flex items-center justify-between text-xs sm:text-sm font-semibold">
+                            <span class="text-gold">À partir de 35 DT</span>
+                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-cocoa hover:text-gold transition">
+                                Commander →
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Carte 5 : Créations au Chocolat -->
+                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush-dark/60 shadow-sm flex flex-col">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-blush relative">
                         <img
                             src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80"
-                            alt="Desserts au chocolat fondants et entremets"
+                            alt="Créations au chocolat fondant et entremets cacao"
                             class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F5ECE3/A8685C?text=Desserts+au+Chocolat';"
+                            data-fallback-title="Créations au Chocolat"
+                            onerror="appliquerFallbackSVG(this)"
                         >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-cocoa text-xs font-semibold shadow-sm border border-gold/25">
+                            Intense Cacao
+                        </span>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
                         <div>
-                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Desserts au Chocolat</h3>
+                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Créations au Chocolat</h3>
                             <p class="text-sm text-cocoa-light leading-relaxed">
-                                Fondants au cœur coulant, mousses aériennes et entremets intenses dédiés aux véritables amoureux du chocolat.
+                                Fondants au cœur coulant, mousses aériennes et entremets riches pour tous les amoureux du chocolat.
                             </p>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-blush/50 flex items-center justify-between text-xs font-semibold">
-                            <span class="text-gold">Sur commande</span>
-                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-rose-dark hover:text-cocoa transition">
-                                Commander en DM →
+                        <div class="mt-5 pt-4 border-t border-blush-dark/50 flex items-center justify-between text-xs sm:text-sm font-semibold">
+                            <span class="text-gold">À partir de 40 DT</span>
+                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-cocoa hover:text-gold transition">
+                                Commander →
                             </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Création 6 : Créations de Saison -->
-                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush/60 shadow-sm flex flex-col">
-                    <div class="aspect-[4/3] w-full overflow-hidden bg-cream relative">
+                <!-- Carte 6 : Éditions Saisonnières -->
+                <article class="creation-card bg-ivory rounded-3xl overflow-hidden border border-blush-dark/60 shadow-sm flex flex-col">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-blush relative">
                         <img
                             src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=80"
-                            alt="Créations pâtissières de saison en édition limitée"
+                            alt="Éditions saisonnières et créations limitées"
                             class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/F5ECE3/A8685C?text=Cr%C3%A9ations+de+Saison';"
+                            data-fallback-title="Éditions Saisonnières"
+                            onerror="appliquerFallbackSVG(this)"
                         >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cocoa text-gold-light text-xs font-semibold shadow-sm">
+                            Édition Limitée
+                        </span>
                     </div>
                     <div class="p-6 flex flex-col flex-grow justify-between">
                         <div>
-                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Créations de Saison</h3>
+                            <h3 class="font-serif text-xl font-bold text-cocoa mb-2">Éditions Saisonnières</h3>
                             <p class="text-sm text-cocoa-light leading-relaxed">
-                                Éditions limitées selon les envies et les fruits du moment. Suivez nos stories sur Instagram pour ne rien manquer !
+                                Des recettes exclusives imaginées au fil des saisons et des fêtes. Suivez nos stories pour ne rien manquer !
                             </p>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-blush/50 flex items-center justify-between text-xs font-semibold">
-                            <span class="text-gold">Sur commande</span>
-                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-rose-dark hover:text-cocoa transition">
-                                Commander en DM →
+                        <div class="mt-5 pt-4 border-t border-blush-dark/50 flex items-center justify-between text-xs sm:text-sm font-semibold">
+                            <span class="text-gold">Sur demande</span>
+                            <a href="https://www.instagram.com/concept_gourmand/" target="_blank" rel="noopener noreferrer" class="text-cocoa hover:text-gold transition">
+                                Commander →
                             </a>
                         </div>
                     </div>
@@ -405,57 +420,57 @@
     </section>
 
     <!-- ========================================== -->
-    <!-- POURQUOI CONCEPT GOURMAND ?                -->
+    <!-- 4. SECTION « POURQUOI CONCEPT GOURMAND ? » -->
     <!-- ========================================== -->
     <section id="a-propos" class="py-20 sm:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-rose-dark mb-3">À Propos</p>
+                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gold mb-3">À propos</p>
                 <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa mb-4">
-                    Pourquoi <span class="italic text-rose-dark">Concept Gourmand</span> ?
+                    Pourquoi <span class="italic text-gold">Concept Gourmand</span> ?
                 </h2>
                 <p class="text-sm sm:text-base text-cocoa-light leading-relaxed">
-                    Chaque dessert quitte notre cuisine avec soin, passion et toute l'authenticité de la pâtisserie maison.
+                    Chaque création quitte notre atelier avec une attention particulière portée au goût, aux textures et à la présentation.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
                 <!-- Atout 1 -->
-                <div class="bg-white rounded-3xl p-8 border border-blush/60 shadow-sm text-center hover:shadow-md transition">
-                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blush-soft text-rose-dark flex items-center justify-center mb-5">
+                <div class="bg-white rounded-3xl p-8 border border-blush-dark/60 shadow-sm text-center hover:shadow-md transition">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blush text-cocoa flex items-center justify-center mb-5">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
                         </svg>
                     </div>
                     <h3 class="font-serif text-xl font-bold text-cocoa mb-2.5">100% Fait Maison</h3>
                     <p class="text-sm text-cocoa-light leading-relaxed">
-                        Préparé en petites quantités avec amour dans notre cuisine, pour un goût authentique et une fraîcheur incomparable.
+                        Préparé en petites quantités dans notre cuisine avec amour et exigence, pour une fraîcheur et un goût authentique.
                     </p>
                 </div>
 
                 <!-- Atout 2 -->
-                <div class="bg-white rounded-3xl p-8 border border-blush/60 shadow-sm text-center hover:shadow-md transition">
-                    <div class="w-14 h-14 mx-auto rounded-2xl bg-cream text-gold flex items-center justify-center mb-5">
+                <div class="bg-white rounded-3xl p-8 border border-blush-dark/60 shadow-sm text-center hover:shadow-md transition">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blush text-gold flex items-center justify-center mb-5">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
                         </svg>
                     </div>
-                    <h3 class="font-serif text-xl font-bold text-cocoa mb-2.5">Ingrédients de Qualité</h3>
+                    <h3 class="font-serif text-xl font-bold text-cocoa mb-2.5">Ingrédients Sélectionnés</h3>
                     <p class="text-sm text-cocoa-light leading-relaxed">
-                        Du beurre fin, du chocolat riche, des œufs frais et des fruits de saison sélectionnés avec soin pour chaque recette.
+                        Du beurre fin, du chocolat de qualité, des œufs frais et des fruits de saison rigoureusement choisis pour chaque recette.
                     </p>
                 </div>
 
                 <!-- Atout 3 -->
-                <div class="bg-white rounded-3xl p-8 border border-blush/60 shadow-sm text-center hover:shadow-md transition">
-                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blush-soft text-rose-dark flex items-center justify-center mb-5">
+                <div class="bg-white rounded-3xl p-8 border border-blush-dark/60 shadow-sm text-center hover:shadow-md transition">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blush text-cocoa flex items-center justify-center mb-5">
                         <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
                         </svg>
                     </div>
-                    <h3 class="font-serif text-xl font-bold text-cocoa mb-2.5">Personnalisation sur Mesure</h3>
+                    <h3 class="font-serif text-xl font-bold text-cocoa mb-2.5">Sur-Mesure pour vos Événements</h3>
                     <p class="text-sm text-cocoa-light leading-relaxed">
-                        Anniversaires, fiançailles, réunions de famille ou simples envies sucrées : chaque création s'adapte à vos souhaits.
+                        Anniversaires, fiançailles, réunions de famille ou simples envies sucrées : chaque dessert s'adapte à vos envies.
                     </p>
                 </div>
             </div>
@@ -463,44 +478,44 @@
     </section>
 
     <!-- ========================================== -->
-    <!-- COMMENT COMMANDER ?                        -->
+    <!-- 5. SECTION « COMMENT COMMANDER ? »         -->
     <!-- ========================================== -->
     <section id="commander" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8">
         <div class="max-w-5xl mx-auto bg-cocoa text-ivory rounded-[2.5rem] p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
-            <!-- Halo doré décoratif -->
-            <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-gold/15 blur-3xl pointer-events-none"></div>
-            <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-rose/20 blur-3xl pointer-events-none"></div>
+            <!-- Lumières décoratives dorées et rose poudré -->
+            <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-gold/20 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-blush/15 blur-3xl pointer-events-none"></div>
 
             <div class="relative z-10 text-center max-w-2xl mx-auto mb-12">
-                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gold-light mb-3">Simple &amp; Personnalisé</p>
+                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gold-light mb-3">Commande Facile</p>
                 <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
                     Comment <span class="italic text-gold-light">Commander</span> ?
                 </h2>
                 <p class="text-sm sm:text-base text-ivory/80 leading-relaxed">
-                    Envie de vous faire plaisir ou de surprendre vos proches ? Passer commande chez Concept Gourmand se fait en quelques instants.
+                    Envie de vous faire plaisir ou d'offrir une création unique ? Commander chez Concept Gourmand se fait en trois étapes simples.
                 </p>
             </div>
 
-            <!-- 3 Étapes -->
+            <!-- 3 étapes -->
             <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
                 <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
                     <span class="font-serif text-2xl font-bold text-gold-light">01</span>
-                    <h3 class="font-semibold text-white mt-2 mb-1.5">Découvrez nos créations</h3>
-                    <p class="text-xs sm:text-sm text-ivory/75">Parcourez nos gâteaux et pâtisseries sur notre page Instagram.</p>
+                    <h3 class="font-semibold text-white mt-2 mb-1.5">Choisissez votre création</h3>
+                    <p class="text-xs sm:text-sm text-ivory/75">Explorez notre galerie ci-dessus ou nos publications sur Instagram.</p>
                 </div>
                 <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
                     <span class="font-serif text-2xl font-bold text-gold-light">02</span>
-                    <h3 class="font-semibold text-white mt-2 mb-1.5">Envoyez un message privé (DM)</h3>
-                    <p class="text-xs sm:text-sm text-ivory/75">Partagez vos envies, la date souhaitée et le nombre de parts avec <strong>@concept_gourmand</strong>.</p>
+                    <h3 class="font-semibold text-white mt-2 mb-1.5">Envoyez un message privé sur Instagram</h3>
+                    <p class="text-xs sm:text-sm text-ivory/75">Indiquez la date souhaitée, le nombre de parts et vos préférences à <strong>@concept_gourmand</strong>.</p>
                 </div>
                 <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-center">
                     <span class="font-serif text-2xl font-bold text-gold-light">03</span>
-                    <h3 class="font-semibold text-white mt-2 mb-1.5">Confirmez et savourez !</h3>
-                    <p class="text-xs sm:text-sm text-ivory/75">Nous préparons votre commande fraîchement pour votre événement.</p>
+                    <h3 class="font-semibold text-white mt-2 mb-1.5">Savourez votre commande</h3>
+                    <p class="text-xs sm:text-sm text-ivory/75">Votre pâtisserie est préparée fraîchement pour un moment inoubliable.</p>
                 </div>
             </div>
 
-            <!-- Bouton principal DM Instagram -->
+            <!-- Bouton direct vers Instagram -->
             <div class="relative z-10 text-center">
                 <a
                     href="https://www.instagram.com/concept_gourmand/"
@@ -511,42 +526,60 @@
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                     </svg>
-                    Envoyer un message sur Instagram
+                    Commander sur Instagram
                 </a>
                 <p class="text-xs text-ivory/60 mt-4">
-                    Merci de passer vos commandes personnalisées quelques jours à l'avance.
+                    Pensez à réserver vos créations personnalisées quelques jours à l'avance.
                 </p>
             </div>
         </div>
     </section>
 
     <!-- ========================================== -->
-    <!-- PIED DE PAGE                               -->
+    <!-- 6. PIED DE PAGE SOBRE                      -->
     <!-- ========================================== -->
-    <footer class="border-t border-blush/60 bg-cream/60 py-10 px-4 text-center">
+    <footer class="border-t border-blush-dark/60 bg-blush/40 py-10 px-4 text-center">
         <div class="max-w-7xl mx-auto flex flex-col items-center gap-3">
             <a href="#" class="font-serif text-2xl font-bold text-cocoa">
-                Concept <span class="italic font-medium text-rose-dark">Gourmand</span>
+                Concept <span class="italic font-medium text-gold">Gourmand</span>
             </a>
             <p class="text-sm text-cocoa-light italic font-serif">
-                La gourmandise fait maison, à chaque bouchée.
+                L'art de la pâtisserie faite maison.
             </p>
             <a
                 href="https://www.instagram.com/concept_gourmand/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-rose-dark hover:text-cocoa transition"
+                class="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-cocoa hover:text-gold transition"
             >
                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                 </svg>
                 @concept_gourmand
             </a>
-            <p class="text-xs text-cocoa-light/70 mt-4">
+            <p class="text-xs text-cocoa-light/75 mt-4">
                 &copy; 2026 Concept Gourmand. Tous droits réservés.
             </p>
         </div>
     </footer>
 
+    <!-- Script de fallback automatique SVG en cas d'erreur de chargement d'image -->
+    <script>
+        function appliquerFallbackSVG(img) {
+            img.onerror = null;
+            const titre = img.getAttribute('data-fallback-title') || 'Concept Gourmand';
+            const svg = `
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+                    <rect width="800" height="600" fill="#F8E8E4"/>
+                    <rect x="28" y="28" width="744" height="544" rx="28" fill="none" stroke="#C89D5C" stroke-width="2" stroke-opacity="0.45"/>
+                    <circle cx="400" cy="245" r="52" fill="#FFFDF9" stroke="#C89D5C" stroke-width="2.5"/>
+                    <path d="M376 262h48v-24a12 12 0 00-12-12h-24a12 12 0 00-12 12v24zm6-36c0-9 18-9 18-18 0 9 18 9 18 18" fill="none" stroke="#4A2C2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="400" y="355" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#4A2C2A">${titre}</text>
+                    <text x="400" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#6E4B48">Concept Gourmand • Fait Maison</text>
+                </svg>
+            `.trim();
+            img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+    </script>
 </body>
 </html>
